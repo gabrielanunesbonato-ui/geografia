@@ -1,0 +1,25 @@
+body{
+    color:rgb(0, 0, 0);
+    background:rgb(95, 87, 160);
+    margin: 0px;
+  font-family: "Bitcount Prop Single Ink", sans-serif;
+}
+header{
+    border-bottom: solid 2px rgb(42, 18, 99);
+    padding: 20px;
+    font-size: 32px;
+    color:rgb(26, 11, 97)
+}
+
+
+section{
+    background: rgb(52, 37, 133);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto{
+    margin-right: 5%;
+}
