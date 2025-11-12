@@ -12,7 +12,7 @@ header{
 }
 
 
-section{
+.chamada{
     background: rgb(52, 37, 133);
     padding-bottom: 80px;
     padding-top: 80px;
@@ -22,4 +22,16 @@ section{
 
 .chamada-texto{
     margin-right: 5%;
+}
+img{
+    heigth: 200px;
+}
+.categoria-videos{
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+}
+.categoria{
+    padding-left: 20px;
+    padding-left: 20px;
 }
